@@ -1,0 +1,284 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Desmond Korbla Aziega | Financial Analyst</title>
+<meta name="description" content="Financial Analyst: FP&A, budgeting and forecasting, Excel and Power BI dashboards, bookkeeping and reconciliation. Based in Murcia, Spain.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#f7f6f2; --surface:#ffffff; --ink:#16202a; --soft:#4d5966; --faint:#7c8794;
+    --line:#e2e0d8; --accent:#0f5c4d; --accent-2:#d9ebe5; --chip:#eef2f0;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --bg:#0f1418; --surface:#161d22; --ink:#e8ecef; --soft:#a9b4bd; --faint:#7d8992;
+           --line:#26313a; --accent:#5cc2a6; --accent-2:#163a32; --chip:#1c262d; }
+  }
+  *{ box-sizing:border-box; }
+  html{ scroll-behavior:smooth; }
+  body{ margin:0; background:var(--bg); color:var(--ink); font:16px/1.6 Inter, system-ui, sans-serif; }
+  a{ color:var(--accent); }
+  h1,h2,h3{ font-family:"Source Serif 4", Georgia, serif; line-height:1.2; margin:0; }
+  .wrap{ max-width:1040px; margin:0 auto; padding:0 20px; }
+
+  nav{ position:sticky; top:0; z-index:10; background:color-mix(in srgb, var(--bg) 92%, transparent); backdrop-filter:blur(6px); border-bottom:1px solid var(--line); }
+  nav .wrap{ display:flex; align-items:center; justify-content:space-between; height:58px; gap:16px; }
+  nav .brand{ font-weight:600; color:var(--ink); text-decoration:none; white-space:nowrap; }
+  nav ul{ display:flex; gap:20px; list-style:none; margin:0; padding:0; font-size:14px; }
+  nav ul a{ color:var(--soft); text-decoration:none; }
+  nav ul a:hover{ color:var(--accent); }
+  @media (max-width:720px){ nav ul{ display:none; } }
+
+  header.hero{ padding:72px 0 56px; }
+  .hero .eyebrow{ color:var(--accent); font-weight:600; font-size:13px; letter-spacing:.08em; text-transform:uppercase; }
+  .hero h1{ font-size:clamp(34px,5.5vw,54px); margin:10px 0 14px; }
+  .hero p.lead{ font-size:clamp(17px,2.2vw,20px); color:var(--soft); max-width:680px; margin:0 0 26px; }
+  .btns{ display:flex; flex-wrap:wrap; gap:10px; }
+  .btn{ display:inline-block; padding:11px 18px; border-radius:8px; font-weight:600; font-size:15px; text-decoration:none; border:1px solid var(--accent); }
+  .btn.primary{ background:var(--accent); color:#fff; }
+  @media (prefers-color-scheme: dark){ .btn.primary{ color:#0f1418; } }
+  .btn.ghost{ color:var(--accent); background:transparent; }
+  .stats{ display:grid; grid-template-columns:repeat(auto-fit,minmax(160px,1fr)); gap:12px; margin-top:40px; }
+  .stat{ background:var(--surface); border:1px solid var(--line); border-radius:12px; padding:16px; }
+  .stat b{ display:block; font-family:"Source Serif 4",serif; font-size:26px; color:var(--accent); }
+  .stat span{ color:var(--soft); font-size:14px; }
+
+  section{ padding:56px 0; border-top:1px solid var(--line); }
+  section h2{ font-size:30px; margin-bottom:8px; }
+  section .sub{ color:var(--soft); margin:0 0 28px; max-width:680px; }
+
+  .grid3{ display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:16px; }
+  .card{ background:var(--surface); border:1px solid var(--line); border-radius:14px; padding:22px; }
+  .card h3{ font-size:20px; margin-bottom:8px; }
+  .card ul{ margin:8px 0 0; padding-left:18px; color:var(--soft); }
+  .card li{ margin-bottom:4px; }
+
+  .projects{ display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:18px; }
+  .project{ background:var(--surface); border:1px solid var(--line); border-radius:14px; overflow:hidden; display:flex; flex-direction:column; }
+  .shot{ aspect-ratio:16/9; background:var(--accent-2); position:relative; overflow:hidden; }
+  .shot img{ width:100%; height:100%; object-fit:cover; display:block; }
+  .shot .ph{ position:absolute; inset:0; display:flex; align-items:center; justify-content:center; font-family:"Source Serif 4",serif; font-size:40px; color:var(--accent); opacity:.55; }
+  .project .body{ padding:18px 20px 20px; display:flex; flex-direction:column; gap:8px; flex:1; }
+  .project h3{ font-size:19px; }
+  .tag{ display:inline-block; font-size:12px; font-weight:600; padding:3px 9px; border-radius:100px; background:var(--chip); color:var(--soft); margin:0 6px 6px 0; }
+  .tag.status{ background:var(--accent-2); color:var(--accent); }
+  .project p{ margin:0; color:var(--soft); font-size:15px; }
+  .project .result{ color:var(--ink); }
+  .project .links{ margin-top:auto; padding-top:6px; font-size:14px; font-weight:600; }
+
+  .timeline{ display:flex; flex-direction:column; gap:14px; }
+  .role{ display:grid; grid-template-columns:170px 1fr; gap:18px; background:var(--surface); border:1px solid var(--line); border-radius:12px; padding:18px 20px; }
+  .role .when{ color:var(--faint); font-size:14px; }
+  .role h3{ font-size:18px; }
+  .role .org{ color:var(--accent); font-weight:600; font-size:15px; }
+  .role p{ margin:6px 0 0; color:var(--soft); font-size:15px; }
+  @media (max-width:640px){ .role{ grid-template-columns:1fr; gap:4px; } }
+
+  .chips{ display:flex; flex-wrap:wrap; gap:8px; }
+  .chips span{ background:var(--surface); border:1px solid var(--line); border-radius:100px; padding:6px 12px; font-size:14px; }
+
+  .two{ display:grid; grid-template-columns:1fr 1fr; gap:16px; }
+  @media (max-width:720px){ .two{ grid-template-columns:1fr; } }
+
+  .contact{ text-align:center; }
+  .contact .btns{ justify-content:center; margin-top:18px; }
+  footer{ padding:26px 0 40px; color:var(--faint); font-size:13px; text-align:center; }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="brand" href="#top">Desmond K. Aziega</a>
+    <ul>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <div class="eyebrow">Financial Analyst · Murcia, Spain · Remote-friendly</div>
+    <h1>Desmond Korbla Aziega</h1>
+    <p class="lead">Accountant and data analyst. I turn financial data into clear budgets, forecasts and dashboards that help businesses decide what to do next.</p>
+    <div class="btns">
+      <a class="btn primary" href="#projects">See my projects</a>
+      <a class="btn ghost" href="https://www.upwork.com/freelancers/~015def72728b2f46aa" target="_blank" rel="noopener">Hire me on Upwork</a>
+    </div>
+    <div class="stats">
+      <div class="stat"><b>10+ years</b><span>accounting, budgeting and reporting</span></div>
+      <div class="stat"><b>USD 10M+</b><span>largest project I kept the books for</span></div>
+      <div class="stat"><b>BSc + MSc</b><span>Accounting; AI &amp; Data Science for Business</span></div>
+      <div class="stat"><b>CSM®</b><span>Certified ScrumMaster</span></div>
+    </div>
+  </div>
+</header>
+
+<section id="services">
+  <div class="wrap">
+    <h2>What I do</h2>
+    <p class="sub">Three services for small and growing businesses, NGOs and finance teams.</p>
+    <div class="grid3">
+      <div class="card">
+        <h3>Financial analysis &amp; FP&amp;A</h3>
+        <ul>
+          <li>Budgets and 12-month forecasts</li>
+          <li>Budget vs actual variance analysis</li>
+          <li>Scenario and sensitivity models</li>
+          <li>Cash flow tracking and KPI reporting</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Excel &amp; Power BI dashboards</h3>
+        <ul>
+          <li>Messy spreadsheets into automated reports</li>
+          <li>Power Query refresh, PivotTables, DAX</li>
+          <li>Management packs and KPI dashboards</li>
+          <li>SQL and Python for larger datasets</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Bookkeeping &amp; reconciliation</h3>
+        <ul>
+          <li>QuickBooks Online and Desktop, Tally ERP</li>
+          <li>Bank reconciliations and month-end close</li>
+          <li>AP/AR management and ageing reviews</li>
+          <li>System setup and staff training</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="wrap">
+    <h2>Projects</h2>
+    <p class="sub">Each project has the working files and method on GitHub. Simulated or practice data is labelled as such.</p>
+    <div class="projects">
+
+      <!-- COMPLETED PROJECT -->
+      <article class="project">
+        <div class="shot"><img src="assets/forecasting.png" alt="Power BI dashboard comparing forecasting models" onerror="this.remove()"><div class="ph">DF</div></div>
+        <div class="body">
+          <div><span class="tag">Python</span><span class="tag">Power BI</span><span class="tag">Forecasting</span></div>
+          <h3>Retail Demand Forecasting &amp; Inventory Simulation</h3>
+          <p class="result">A stacking ensemble cut forecast error (RMSE) by about 9.5% against the best classical model across 502 Walmart M5 series.</p>
+          <p>An inventory cost simulation tested when better forecasts actually save money; results in a four-page Power BI dashboard.</p>
+          <div class="links"><a href="https://github.com/Daziega/retail-demand-forecasting" target="_blank" rel="noopener">View on GitHub →</a></div>
+        </div>
+      </article>
+
+      <!-- COMPLETED PROJECT -->
+      <article class="project">
+        <div class="shot"><img src="assets/stellarmart.png" alt="Excel sales dashboards" onerror="this.remove()"><div class="ph">SM</div></div>
+        <div class="body">
+          <div><span class="tag">Excel</span><span class="tag">Power Query</span><span class="tag">PivotTables</span></div>
+          <h3>StellarMart E-Commerce Analytics</h3>
+          <p class="result">Three interactive dashboards on 5,000 transactions (USD 13.3M) found East region growth of 21.7% and a 5.6% Groceries decline.</p>
+          <p>Recommended where to invest based on category and regional trends.</p>
+          <div class="links"><a href="https://github.com/Daziega/StellarMart-Excel-Analytics" target="_blank" rel="noopener">View on GitHub →</a></div>
+        </div>
+      </article>
+
+      <!-- IN PROGRESS: when finished, replace the status tag, result line and link -->
+      <article class="project">
+        <div class="shot"><img src="assets/budget-vs-actual.png" alt="Budget vs actual variance pack" onerror="this.remove()"><div class="ph">BvA</div></div>
+        <div class="body">
+          <div><span class="tag status">In progress</span><span class="tag">Power Query</span><span class="tag">FP&amp;A</span></div>
+          <h3>Automated Budget vs Actual Pack</h3>
+          <p>A monthly variance pack that refreshes when a new month's ledger file lands in a folder, with an EBIT bridge and commentary. Simulated company data.</p>
+        </div>
+      </article>
+
+      <article class="project">
+        <div class="shot"><img src="assets/quickbooks-close.png" alt="QuickBooks month-end close" onerror="this.remove()"><div class="ph">QB</div></div>
+        <div class="body">
+          <div><span class="tag status">In progress</span><span class="tag">QuickBooks</span><span class="tag">Bookkeeping</span></div>
+          <h3>Month-End Close in QuickBooks Online</h3>
+          <p>Transaction categorisation, bank reconciliation, adjusting entries and a close pack with KPIs, on QuickBooks' practice company.</p>
+        </div>
+      </article>
+
+      <article class="project">
+        <div class="shot"><img src="assets/budget-model.png" alt="12-month budget and forecast model" onerror="this.remove()"><div class="ph">FC</div></div>
+        <div class="body">
+          <div><span class="tag status">In progress</span><span class="tag">Excel</span><span class="tag">Scenarios</span></div>
+          <h3>12-Month Budget &amp; Cash Forecast Model</h3>
+          <p>A driver-based budget with a one-cell base, upside and downside switch, cash flow and a growth x margin sensitivity table.</p>
+        </div>
+      </article>
+
+      <article class="project">
+        <div class="shot"><img src="assets/inditex.png" alt="Inditex financial dashboard" onerror="this.remove()"><div class="ph">ITX</div></div>
+        <div class="body">
+          <div><span class="tag status">In progress</span><span class="tag">Power BI</span><span class="tag">Financial analysis</span></div>
+          <h3>Inditex Five-Year Financial Dashboard</h3>
+          <p>Margins, growth and cash conversion from Inditex's annual reports, with a one-page analyst note.</p>
+        </div>
+      </article>
+
+      <article class="project">
+        <div class="shot"><img src="assets/receivables.png" alt="Receivables ageing dashboard" onerror="this.remove()"><div class="ph">AR</div></div>
+        <div class="body">
+          <div><span class="tag status">In progress</span><span class="tag">SQL</span><span class="tag">Credit risk</span></div>
+          <h3>Receivables Ageing &amp; Credit Risk Review</h3>
+          <p>SQL ageing, an expected-credit-loss provision, duplicate invoice checks and customer concentration. Simulated company data.</p>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="wrap">
+    <h2>Experience</h2>
+    <p class="sub">Accounting, budgeting and reporting across construction, fintech, NGOs and retail.</p>
+    <div class="timeline">
+      <div class="role"><div class="when">06/2026 to 08/2026</div><div><h3>Data Science Intern</h3><div class="org">Kuuli Technologies</div><p>Turned client requirements into build-ready specifications and tested AI tools against measurable criteria, working in agile sprints with Jira.</p></div></div>
+      <div class="role"><div class="when">08/2023 to 09/2025</div><div><h3>Accountant, Finance &amp; Operations</h3><div class="org">MES Contracting and Trading Ltd</div><p>Ran payroll for 110 to 150 staff and handled monthly, quarterly and annual tax filings. AP/AR, cash flow tracking, monthly reconciliation and period-end closing across about six projects from USD 100,000 to over USD 10 million; reports for leadership budget decisions.</p></div></div>
+      <div class="role"><div class="when">07/2021 to 07/2023</div><div><h3>Accountant</h3><div class="org">Meaningful Life International</div><p>Led budgeting, forecasting, reconciliations and monthly variance analysis; prepared reports for management and US donor partners; ran payroll for 23 staff and handled tax filings.</p></div></div>
+      <div class="role"><div class="when">01/2017 to 12/2020</div><div><h3>Founder &amp; Financial Systems Consultant</h3><div class="org">Dezlom Enterprise</div><p>Delivered USD 200K+ in government IT contracts and implemented QuickBooks and Tally ERP for clients across West Africa.</p></div></div>
+      <div class="role"><div class="when">08/2014 to 12/2015</div><div><h3>Project Officer</h3><div class="org">Dalex Finance &amp; Leasing</div><p>Grew a mobile lending product's revolving fund 5× in 18 months; weekly, monthly and quarterly performance reporting for management.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="wrap">
+    <h2>Skills &amp; education</h2>
+    <p class="sub">The tools I use every day, and where I learned the theory.</p>
+    <div class="chips" style="margin-bottom:24px">
+      <span>Financial reporting</span><span>Budgeting &amp; forecasting</span><span>Variance analysis</span><span>Reconciliation</span><span>Period-end close</span><span>Cash flow</span><span>Excel (advanced)</span><span>Power Query</span><span>Power BI</span><span>SQL</span><span>Python</span><span>QuickBooks</span><span>Tally ERP</span><span>Agile / Scrum</span>
+    </div>
+    <div class="two">
+      <div class="card"><h3>MSc AI &amp; Data Science for Business</h3><p style="margin:4px 0 0;color:var(--soft)">ENAE Business School, Spain · 2025 to 2026</p></div>
+      <div class="card"><h3>BSc Accounting</h3><p style="margin:4px 0 0;color:var(--soft)">University of Professional Studies, Accra · 2007 to 2011</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="wrap">
+    <h2>Let's work together</h2>
+    <p class="sub" style="margin:8px auto 0">Tell me what you need. I'll reply within a day with a short plan and a fixed quote. English and basic Spanish, CET time zone.</p>
+    <div class="btns">
+      <a class="btn primary" href="mailto:daziega@gmail.com">daziega@gmail.com</a>
+      <a class="btn ghost" href="https://www.linkedin.com/in/desmond-aziega/" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn ghost" href="https://github.com/Daziega" target="_blank" rel="noopener">GitHub</a>
+      <a class="btn ghost" href="https://www.upwork.com/freelancers/~015def72728b2f46aa" target="_blank" rel="noopener">Upwork</a>
+    </div>
+  </div>
+</section>
+
+<footer>© <span id="yr">2026</span> Desmond Korbla Aziega</footer>
+<script>document.getElementById("yr").textContent = new Date().getFullYear();</script>
+</body>
+</html>
