@@ -10,18 +10,14 @@
 <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
   :root{
-    --bg:#f7f6f2; --surface:#ffffff; --ink:#16202a; --soft:#4d5966; --faint:#7c8794;
-    --line:#e2e0d8; --accent:#0f5c4d; --accent-2:#d9ebe5; --chip:#eef2f0;
-  }
-  @media (prefers-color-scheme: dark){
-    :root{ --bg:#0f1418; --surface:#161d22; --ink:#e8ecef; --soft:#a9b4bd; --faint:#7d8992;
-           --line:#26313a; --accent:#5cc2a6; --accent-2:#163a32; --chip:#1c262d; }
+    --bg:#ffffff; --surface:#ffffff; --ink:#0f1b2d; --soft:#4a5668; --faint:#6b7687;
+    --line:#e3e8ef; --navy:#0f2547; --accent:#2b5a9c; --accent-2:#e9eff8; --chip:#f2f5fa;
   }
   *{ box-sizing:border-box; }
   html{ scroll-behavior:smooth; }
   body{ margin:0; background:var(--bg); color:var(--ink); font:16px/1.6 Inter, system-ui, sans-serif; }
   a{ color:var(--accent); }
-  h1,h2,h3{ font-family:"Source Serif 4", Georgia, serif; line-height:1.2; margin:0; }
+  h1,h2,h3{ font-family:"Source Serif 4", Georgia, serif; line-height:1.2; margin:0; color:var(--navy); }
   .wrap{ max-width:1040px; margin:0 auto; padding:0 20px; }
 
   nav{ position:sticky; top:0; z-index:10; background:color-mix(in srgb, var(--bg) 92%, transparent); backdrop-filter:blur(6px); border-bottom:1px solid var(--line); }
@@ -38,12 +34,13 @@
   .hero p.lead{ font-size:clamp(17px,2.2vw,20px); color:var(--soft); max-width:680px; margin:0 0 26px; }
   .btns{ display:flex; flex-wrap:wrap; gap:10px; }
   .btn{ display:inline-block; padding:11px 18px; border-radius:8px; font-weight:600; font-size:15px; text-decoration:none; border:1px solid var(--accent); }
-  .btn.primary{ background:var(--accent); color:#fff; }
-  @media (prefers-color-scheme: dark){ .btn.primary{ color:#0f1418; } }
+  .btn.primary{ background:var(--navy); border-color:var(--navy); color:#fff; }
+  .btn.primary:hover{ background:var(--accent); border-color:var(--accent); }
   .btn.ghost{ color:var(--accent); background:transparent; }
   .stats{ display:grid; grid-template-columns:repeat(auto-fit,minmax(160px,1fr)); gap:12px; margin-top:40px; }
   .stat{ background:var(--surface); border:1px solid var(--line); border-radius:12px; padding:16px; }
-  .stat b{ display:block; font-family:"Source Serif 4",serif; font-size:26px; color:var(--accent); }
+  .stat b{ display:block; font-family:"Source Serif 4",serif; font-size:26px; color:var(--navy); }
+  .stat{ border-top:3px solid var(--accent); }
   .stat span{ color:var(--soft); font-size:14px; }
 
   section{ padding:56px 0; border-top:1px solid var(--line); }
